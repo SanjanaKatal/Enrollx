@@ -142,14 +142,3 @@ Log in using either the Admin or Student credentials provided above.
 
 ---
 
-## 6. DBMS Viva & Academic Documentation Index
-
-All DBMS evaluation documents are available in the [`docs/`](docs/) directory:
-- [Abstract & Scope](docs/abstract.md)
-- [Requirements Specification (SRS)](docs/requirements.md)
-- [Mermaid ER Diagram & Cardinality](docs/er-diagram.md)
-- [Data Flow Diagrams (Level 0 and Level 1)](docs/dfd.md)
-- [Normalization Proofs (1NF to 3NF)](docs/normalization.md)
-- [10 Required Complex SQL Queries](docs/sql-queries.md)
-- [Test Cases & Concurrency Test Plan](docs/test-cases.md)
-- [Top 25 DBMS Viva Questions & Detailed Answers](docs/viva-questions.md)
